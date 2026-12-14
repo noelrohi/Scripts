@@ -42,8 +42,8 @@
       "null"
     ],
     "path": "CoreBots.cs",
-    "size": 474959,
-    "sha256": "f86448163f2f7b28300f70902e0b2c32757c41f315b8c34a465662852f1878e8",
+    "size": 477855,
+    "sha256": "f69c4a859a4b0db13a16a0bb3a25df5ee85414400ebe821e731f8df7a9745fb6",
     "fileName": "CoreBots.cs",
     "downloadUrl": "https://raw.githubusercontent.com/auqw/Scripts/Skua/CoreBots.cs"
   },
@@ -34368,8 +34368,8 @@
       "frostvale"
     ],
     "path": "Seasonal/Frostvale/Story/CoreFrostvale.cs",
-    "size": 60580,
-    "sha256": "c099c8e95c44a3da386ad01e76ff6e01476e93a07293c3a360b45e98d86f8472",
+    "size": 63746,
+    "sha256": "9bf973a6db57efa10453388492bc0c69ccc383c83967ee433b2c1a0ac7664e76",
     "fileName": "CoreFrostvale.cs",
     "downloadUrl": "https://raw.githubusercontent.com/auqw/Scripts/Skua/Seasonal/Frostvale/Story/CoreFrostvale.cs"
   },
@@ -35688,5 +35688,36 @@
     "sha256": "59a520309ca47b616a4288fd0fc2eba442212d9da205dabafdf39258afb29c46",
     "fileName": "RestoreLoadout.cs",
     "downloadUrl": "https://raw.githubusercontent.com/auqw/Scripts/Skua/Ultrasv3/RestoreLoadout.cs"
+  },
+  {
+    "name": "Celestimas Market Merge",
+    "description": "Farms the Celestimas Market Merge [2818] in /dragonfrostval.",
+    "tags": [
+      "dragonfrostval",
+      "merge",
+      "celestimas",
+      "market",
+      "merge"
+    ],
+    "path": "Seasonal/Frostvale/CelestimasMarketShop.cs",
+    "size": 5473,
+    "sha256": "1acde161849dcea9b7620716bb25046d7586473824606196b5c6313e7df8bfa8",
+    "fileName": "CelestimasMarketShop.cs",
+    "downloadUrl": "https://raw.githubusercontent.com/auqw/Scripts/Skua/Seasonal/Frostvale/CelestimasMarketShop.cs"
+  },
+  {
+    "name": "DragonFrostval",
+    "description": "Completes the quest chain in /dragonfrostval.",
+    "tags": [
+      "dragonfrostval",
+      "story",
+      "quests",
+      "dragonfrostval"
+    ],
+    "path": "Seasonal/Frostvale/Story/29DragonFrostval.cs",
+    "size": 870,
+    "sha256": "b012a1c85759dbf16e490c6abe995a1cc541b565ed3bfabd174d4a76d60d9caa",
+    "fileName": "29DragonFrostval.cs",
+    "downloadUrl": "https://raw.githubusercontent.com/auqw/Scripts/Skua/Seasonal/Frostvale/Story/29DragonFrostval.cs"
   }
 ]
